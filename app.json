@@ -1,0 +1,55 @@
+{
+  "expo": {
+    "name": "Octane-serviceengineer",
+    "slug": "Octane-serviceengineer",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "icon": "./assets/icon.png",
+    "userInterfaceStyle": "light",
+    "newArchEnabled": true,
+
+    "splash": {
+      "image": "./assets/splash-icon.png",
+      "resizeMode": "contain",
+      "backgroundColor": "#ffffff"
+    },
+
+    "ios": {
+      "supportsTablet": true
+    },
+
+    "android": {
+      "adaptiveIcon": {
+        "foregroundImage": "./assets/adaptive-icon.png",
+        "backgroundColor": "#ffffff"
+      },
+      "edgeToEdgeEnabled": true,
+      "package": "com.iiiqbets.Octaneserviceengineer",
+      "googleServicesFile": "./google-services.json"
+    },
+
+    "plugins": [
+      "@react-native-firebase/messaging",
+      "@react-native-firebase/app",
+      "expo-build-properties"
+    ],
+
+    "web": {
+      "favicon": "./assets/favicon.png"
+    },
+
+    "extra": {
+      "eas": {
+        "projectId": "27f19297-bbd5-4915-99c0-6031effd46c8"
+      }
+    },
+
+    "runtimeVersion": {
+      "policy": "appVersion"
+    },
+
+    "updates": {
+      "url": "https://u.expo.dev/27f19297-bbd5-4915-99c0-6031effd46c8"
+    }
+  }
+}
